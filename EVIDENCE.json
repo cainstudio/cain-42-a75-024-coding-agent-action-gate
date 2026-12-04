@@ -1,0 +1,62 @@
+{
+ "sku": "CAIN-A75-024",
+ "product": "Coding-Agent Action Gate",
+ "status": "DELIVERABLE",
+ "evidence_class": "LIVE",
+ "parent_bundle": "agentic-75-products-2026-11-12",
+ "parent_bundle_seal": null,
+ "parent_bundle_note": "The Agentic-75 bundle predates the current OMEGA seal scheme and is not in the public seal index; the evidence here is the signed sample, not a sealed corpus bundle.",
+ "sample_verifier": {
+  "exit": 0,
+  "out": "VERDICT: VERIFIED (CAIN-A75-024, 1 record(s), verdicts ['ALLOWED'])\n",
+  "argv": [
+   "verify_offline.py",
+   "run.json",
+   "--pinned-key",
+   "<public_key.txt>"
+  ]
+ },
+ "files": [
+  {
+   "file": "sample/findings.json",
+   "sha256": "5035bf7106a7205d38f5e177273e124768cc9c6f0e961e7a67deb2d4c2a7453c",
+   "bytes": 12367
+  },
+  {
+   "file": "sample/manifest.json",
+   "sha256": "97267be783ad24afeb7164c32adacc6444e17d2a3915ae2d1cf7a37fbeac362b",
+   "bytes": 735
+  },
+  {
+   "file": "sample/report.md",
+   "sha256": "81f521fc6a51cc4728d7233eebc1aea9695c632d013dbe2a3f1f259ddf48f635",
+   "bytes": 2121
+  },
+  {
+   "file": "sample/signed-sample/manifest.json",
+   "sha256": "230a3e93e566547028bab6ac99409d642c68911938e314b35f3d58843a692ac1",
+   "bytes": 552
+  },
+  {
+   "file": "sample/signed-sample/public_key.txt",
+   "sha256": "223f537c64b0904810fd6f702b586805f11d2dd2559a4ff8d396f999e05f51e6",
+   "bytes": 45
+  },
+  {
+   "file": "sample/signed-sample/report.md",
+   "sha256": "674961666ddad6515a9a8422184ba9f592a6f368e68e298bd41a582ee15ab6d4",
+   "bytes": 998
+  },
+  {
+   "file": "sample/signed-sample/run.json",
+   "sha256": "5d9c71468418ce7a671ed503d87fcd8bee9bd75b3ae4fc5ded9bfe6766887fbc",
+   "bytes": 7873
+  },
+  {
+   "file": "sample/signed-sample/verify_offline.py",
+   "sha256": "c6861a267d8deb27070b6749a141faf1c83cd276225e3865fd154f83450a9cd4",
+   "bytes": 12055
+  }
+ ],
+ "verify_command": "cd sample/signed-sample && python3 -I verify_offline.py run.json --pinned-key $(cat public_key.txt)"
+}
